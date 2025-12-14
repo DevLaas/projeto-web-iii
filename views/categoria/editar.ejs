@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Editar Categoria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="p-3 mb-2 bg-dark text-white">
+
+    <div class="container mt-4">
+
+        <h2>EDITAR CATEGORIA</h2>
+
+        <form action="/categorias/editar/<%= categoria._id %>" method="POST">
+
+            <div class="mb-3">
+                <label class="form-label">Nome da categoria</label>
+                <input type="text" name="nome" class="form-control" value="<%= categoria.nome %>" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Descrição</label>
+                <input type="text" name="descricao" class="form-control" value="<%= categoria.descricao %>" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Plataforma</label>
+                <input type="text" name="plataforma" class="form-control" value="<%= categoria.plataforma %>" required>
+            </div>
+
+            <button type="submit" class="btn btn-success">Salvar Alterações</button>
+            <a href="/categorias" class="btn btn-danger">Cancelar</a>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
